@@ -77,4 +77,4 @@ Data cleaning, data validation, RFM analysis, customer segmentation, churn flagg
 | `Dataset.rar` | Project data |
 ## Credits
 
-Built by following a tutorial by [Mansi G.](https://www.youtube.com/@Mansi.goel.offical)
+Built by following a tutorial by [Mansi G.](https://www.youtube.com/@Mansi.goel.offica
