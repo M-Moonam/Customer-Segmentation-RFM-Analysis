@@ -75,6 +75,3 @@ Data cleaning, data validation, RFM analysis, customer segmentation, churn flagg
 | `Python Files` | RFM segmentation notebook |
 | `Dashboard.pdf` | Power BI dashboard export |
 | `Dataset.rar` | Project data |
-## Credits
-
-Built by following a tutorial by [Mansi G.](https://www.youtube.com/@Mansi.goel.offica
